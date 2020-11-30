@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301F20T26/BookShelf/blob/dev/doc/plantuml/uml__object_specification_rev2.png)
